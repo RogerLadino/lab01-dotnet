@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Aprendiz\\source\\repos\\BlankNetDeRoger\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7DA0332-E62F-49B1-BF8B-D31282C4D3BB}|CompanyEmployees\\CompanyEmployees.csproj|c:\\users\\aprendiz\\source\\repos\\blanknetderoger\\companyemployees\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7DA0332-E62F-49B1-BF8B-D31282C4D3BB}|CompanyEmployees\\CompanyEmployees.csproj|solutionrelative:companyemployees\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB5CFBD6-54D4-4123-99F7-DD5EFDBD2649}|LoggingService\\LoggingService.csproj|c:\\users\\aprendiz\\source\\repos\\blanknetderoger\\loggingservice\\loggermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB5CFBD6-54D4-4123-99F7-DD5EFDBD2649}|LoggingService\\LoggingService.csproj|solutionrelative:loggingservice\\loggermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7DA0332-E62F-49B1-BF8B-D31282C4D3BB}|CompanyEmployees\\CompanyEmployees.csproj|c:\\users\\aprendiz\\source\\repos\\blanknetderoger\\companyemployees\\extensions\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7DA0332-E62F-49B1-BF8B-D31282C4D3BB}|CompanyEmployees\\CompanyEmployees.csproj|solutionrelative:companyemployees\\extensions\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7DA0332-E62F-49B1-BF8B-D31282C4D3BB}|CompanyEmployees\\CompanyEmployees.csproj|c:\\users\\aprendiz\\source\\repos\\blanknetderoger\\companyemployees\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7DA0332-E62F-49B1-BF8B-D31282C4D3BB}|CompanyEmployees\\CompanyEmployees.csproj|solutionrelative:companyemployees\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7DA0332-E62F-49B1-BF8B-D31282C4D3BB}|CompanyEmployees\\CompanyEmployees.csproj|c:\\users\\aprendiz\\source\\repos\\blanknetderoger\\companyemployees\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F7DA0332-E62F-49B1-BF8B-D31282C4D3BB}|CompanyEmployees\\CompanyEmployees.csproj|solutionrelative:companyemployees\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7DA0332-E62F-49B1-BF8B-D31282C4D3BB}|CompanyEmployees\\CompanyEmployees.csproj|c:\\users\\aprendiz\\source\\repos\\blanknetderoger\\companyemployees\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7DA0332-E62F-49B1-BF8B-D31282C4D3BB}|CompanyEmployees\\CompanyEmployees.csproj|solutionrelative:companyemployees\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\source\\repos\\BlankNetDeRoger\\CompanyEmployees\\appsettings.json",
+              "RelativeDocumentMoniker": "CompanyEmployees\\appsettings.json",
+              "ToolTip": "C:\\Users\\Aprendiz\\source\\repos\\BlankNetDeRoger\\CompanyEmployees\\appsettings.json",
+              "RelativeToolTip": "CompanyEmployees\\appsettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-11T22:07:35.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\source\\repos\\BlankNetDeRoger\\CompanyEmployees\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "CompanyEmployees\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\source\\repos\\BlankNetDeRoger\\CompanyEmployees\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "CompanyEmployees\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T22:01:56.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GamesController.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\source\\repos\\BlankNetDeRoger\\CompanyEmployees\\Controllers\\GamesController.cs",
+              "RelativeDocumentMoniker": "CompanyEmployees\\Controllers\\GamesController.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\source\\repos\\BlankNetDeRoger\\CompanyEmployees\\Controllers\\GamesController.cs",
+              "RelativeToolTip": "CompanyEmployees\\Controllers\\GamesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T21:53:49.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoggerManager.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\source\\repos\\BlankNetDeRoger\\LoggingService\\LoggerManager.cs",
+              "RelativeDocumentMoniker": "LoggingService\\LoggerManager.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\source\\repos\\BlankNetDeRoger\\LoggingService\\LoggerManager.cs",
+              "RelativeToolTip": "LoggingService\\LoggerManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T21:45:40.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServiceExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\source\\repos\\BlankNetDeRoger\\CompanyEmployees\\Extensions\\ServiceExtensions.cs",
+              "RelativeDocumentMoniker": "CompanyEmployees\\Extensions\\ServiceExtensions.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\source\\repos\\BlankNetDeRoger\\CompanyEmployees\\Extensions\\ServiceExtensions.cs",
+              "RelativeToolTip": "CompanyEmployees\\Extensions\\ServiceExtensions.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAD4vxYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T21:30:30.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\source\\repos\\BlankNetDeRoger\\CompanyEmployees\\Program.cs",
+              "RelativeDocumentMoniker": "CompanyEmployees\\Program.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\source\\repos\\BlankNetDeRoger\\CompanyEmployees\\Program.cs",
+              "RelativeToolTip": "CompanyEmployees\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA+wBUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T20:42:45.355Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

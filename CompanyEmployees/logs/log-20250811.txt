@@ -1,0 +1,271 @@
+[16:29:39 INFORMATION] Now listening on: https://localhost:7071
+[16:29:39 INFORMATION] Now listening on: http://localhost:5294
+[16:29:39 INFORMATION] Application started. Press Ctrl+C to shut down.
+[16:29:39 INFORMATION] Hosting environment: Development
+[16:29:39 INFORMATION] Content root path: C:\Users\Aprendiz\source\repos\BlankNetDeRoger\CompanyEmployees
+[16:29:39 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/swagger/index.html - null null
+[16:29:39 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/swagger/index.html - 200 null text/html;charset=utf-8 148.6063ms
+[16:29:39 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/_framework/aspnetcore-browser-refresh.js - null null
+[16:29:39 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/_vs/browserLink - null null
+[16:29:39 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/_framework/aspnetcore-browser-refresh.js - 200 13768 application/javascript; charset=utf-8 11.8906ms
+[16:29:39 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/_vs/browserLink - 200 null text/javascript; charset=UTF-8 42.5718ms
+[16:29:39 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/swagger/v1/swagger.json - null null
+[16:29:39 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 101.2077ms
+[16:45:00 INFORMATION] Now listening on: https://localhost:7071
+[16:45:00 INFORMATION] Now listening on: http://localhost:5294
+[16:45:00 INFORMATION] Application started. Press Ctrl+C to shut down.
+[16:45:00 INFORMATION] Hosting environment: Development
+[16:45:00 INFORMATION] Content root path: C:\Users\Aprendiz\source\repos\BlankNetDeRoger\CompanyEmployees
+[16:45:00 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/swagger/index.html - null null
+[16:45:00 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/swagger/index.html - 200 null text/html;charset=utf-8 152.6711ms
+[16:45:00 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/_vs/browserLink - null null
+[16:45:00 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/_framework/aspnetcore-browser-refresh.js - null null
+[16:45:00 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/_framework/aspnetcore-browser-refresh.js - 200 13768 application/javascript; charset=utf-8 26.4096ms
+[16:45:00 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/_vs/browserLink - 200 null text/javascript; charset=UTF-8 44.2029ms
+[16:45:00 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/swagger/v1/swagger.json - null null
+[16:45:01 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 97.5116ms
+[16:46:14 INFORMATION] Now listening on: https://localhost:7071
+[16:46:14 INFORMATION] Now listening on: http://localhost:5294
+[16:46:14 INFORMATION] Application started. Press Ctrl+C to shut down.
+[16:46:14 INFORMATION] Hosting environment: Development
+[16:46:14 INFORMATION] Content root path: C:\Users\Aprendiz\source\repos\BlankNetDeRoger\CompanyEmployees
+[16:46:15 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/swagger/index.html - null null
+[16:46:15 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/swagger/index.html - 200 null text/html;charset=utf-8 146.7061ms
+[16:46:15 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/_vs/browserLink - null null
+[16:46:15 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/_framework/aspnetcore-browser-refresh.js - null null
+[16:46:15 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/_framework/aspnetcore-browser-refresh.js - 200 13768 application/javascript; charset=utf-8 18.4789ms
+[16:46:15 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/_vs/browserLink - 200 null text/javascript; charset=UTF-8 39.5945ms
+[16:46:15 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/swagger/v1/swagger.json - null null
+[16:46:15 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 87.8502ms
+[16:57:20 INFORMATION] Now listening on: https://localhost:7071
+[16:57:20 INFORMATION] Now listening on: http://localhost:5294
+[16:57:20 INFORMATION] Application started. Press Ctrl+C to shut down.
+[16:57:20 INFORMATION] Hosting environment: Development
+[16:57:20 INFORMATION] Content root path: C:\Users\Aprendiz\source\repos\BlankNetDeRoger\CompanyEmployees
+[16:57:20 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/swagger/index.html - null null
+[16:57:20 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/swagger/index.html - 200 null text/html;charset=utf-8 160.1106ms
+[16:57:20 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/_vs/browserLink - null null
+[16:57:20 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/_framework/aspnetcore-browser-refresh.js - null null
+[16:57:20 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/_framework/aspnetcore-browser-refresh.js - 200 13768 application/javascript; charset=utf-8 12.0801ms
+[16:57:20 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/_vs/browserLink - 200 null text/javascript; charset=UTF-8 39.2006ms
+[16:57:20 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/swagger/v1/swagger.json - null null
+[16:57:21 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 88.7596ms
+[17:06:39 INFORMATION] Now listening on: https://localhost:7071
+[17:06:39 INFORMATION] Now listening on: http://localhost:5294
+[17:06:39 INFORMATION] Application started. Press Ctrl+C to shut down.
+[17:06:39 INFORMATION] Hosting environment: Development
+[17:06:39 INFORMATION] Content root path: C:\Users\Aprendiz\source\repos\BlankNetDeRoger\CompanyEmployees
+[17:06:40 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/swagger/index.html - null null
+[17:06:40 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/swagger/index.html - 200 null text/html;charset=utf-8 152.5923ms
+[17:06:40 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/_vs/browserLink - null null
+[17:06:40 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/_framework/aspnetcore-browser-refresh.js - null null
+[17:06:40 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/_framework/aspnetcore-browser-refresh.js - 200 13768 application/javascript; charset=utf-8 13.8228ms
+[17:06:40 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/_vs/browserLink - 200 null text/javascript; charset=UTF-8 45.1022ms
+[17:06:40 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/swagger/v1/swagger.json - null null
+[17:06:40 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 100.7417ms
+[17:06:44 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/WeatherForecast - null null
+[17:06:44 INFORMATION] Executing endpoint 'CompanyEmployees.Controllers.WeatherForecastController.Get (CompanyEmployees)'
+[17:06:44 INFORMATION] Route matched with {action = "Get", controller = "WeatherForecast"}. Executing controller action with signature System.Collections.Generic.IEnumerable`1[CompanyEmployees.WeatherForecast] Get() on controller CompanyEmployees.Controllers.WeatherForecastController (CompanyEmployees).
+[17:06:44 INFORMATION] Information
+[17:06:44 WARNING] Warning
+[17:06:44 ERROR] Error
+[17:06:44 INFORMATION] Executing ObjectResult, writing value of type 'CompanyEmployees.WeatherForecast[]'.
+[17:06:44 INFORMATION] Executed action CompanyEmployees.Controllers.WeatherForecastController.Get (CompanyEmployees) in 19.9479ms
+[17:06:44 INFORMATION] Executed endpoint 'CompanyEmployees.Controllers.WeatherForecastController.Get (CompanyEmployees)'
+[17:06:44 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/WeatherForecast - 200 null application/json; charset=utf-8 50.6727ms
+[17:06:45 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/WeatherForecast - null null
+[17:06:45 INFORMATION] Executing endpoint 'CompanyEmployees.Controllers.WeatherForecastController.Get (CompanyEmployees)'
+[17:06:45 INFORMATION] Route matched with {action = "Get", controller = "WeatherForecast"}. Executing controller action with signature System.Collections.Generic.IEnumerable`1[CompanyEmployees.WeatherForecast] Get() on controller CompanyEmployees.Controllers.WeatherForecastController (CompanyEmployees).
+[17:06:45 INFORMATION] Information
+[17:06:45 WARNING] Warning
+[17:06:45 ERROR] Error
+[17:06:45 INFORMATION] Executing ObjectResult, writing value of type 'CompanyEmployees.WeatherForecast[]'.
+[17:06:45 INFORMATION] Executed action CompanyEmployees.Controllers.WeatherForecastController.Get (CompanyEmployees) in 3.4322ms
+[17:06:45 INFORMATION] Executed endpoint 'CompanyEmployees.Controllers.WeatherForecastController.Get (CompanyEmployees)'
+[17:06:45 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/WeatherForecast - 200 null application/json; charset=utf-8 13.3592ms
+[17:07:41 DEBUG] Config reload token fired. Checking for changes...
+[17:07:57 DEBUG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+[17:07:57 DEBUG] Hosting starting
+[17:07:57 INFORMATION] Now listening on: https://localhost:7071
+[17:07:57 INFORMATION] Now listening on: http://localhost:5294
+[17:07:57 DEBUG] Loaded hosting startup assembly CompanyEmployees
+[17:07:57 DEBUG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+[17:07:57 DEBUG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+[17:07:57 DEBUG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+[17:07:57 INFORMATION] Application started. Press Ctrl+C to shut down.
+[17:07:57 INFORMATION] Hosting environment: Development
+[17:07:57 INFORMATION] Content root path: C:\Users\Aprendiz\source\repos\BlankNetDeRoger\CompanyEmployees
+[17:07:57 DEBUG] Hosting started
+[17:07:58 DEBUG] Connection id "0HNEP4E3RN9F1" accepted.
+[17:07:58 DEBUG] Connection id "0HNEP4E3RN9F1" started.
+[17:07:58 DEBUG] Connection id "0HNEP4E3RN9F1" received FIN.
+[17:07:58 DEBUG] Connection id "0HNEP4E3RN9F2" received FIN.
+[17:07:58 DEBUG] Connection id "0HNEP4E3RN9F2" accepted.
+[17:07:58 DEBUG] Connection id "0HNEP4E3RN9F2" started.
+[17:07:58 DEBUG] Connection id "0HNEP4E3RN9F3" accepted.
+[17:07:58 DEBUG] Connection id "0HNEP4E3RN9F3" started.
+[17:07:58 DEBUG] Failed to authenticate HTTPS connection.
+[17:07:58 DEBUG] Failed to authenticate HTTPS connection.
+[17:07:58 DEBUG] Connection id "0HNEP4E3RN9F1" stopped.
+[17:07:58 DEBUG] Connection id "0HNEP4E3RN9F2" stopped.
+[17:07:58 DEBUG] Connection id "0HNEP4E3RN9F1" sending FIN because: "The Socket transport's send loop completed gracefully."
+[17:07:58 DEBUG] Connection id "0HNEP4E3RN9F2" sending FIN because: "The Socket transport's send loop completed gracefully."
+[17:07:58 DEBUG] Connection 0HNEP4E3RN9F3 established using the following protocol: "Tls12"
+[17:07:58 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/swagger/index.html - null null
+[17:07:58 DEBUG] Wildcard detected, all requests with hosts will be allowed.
+[17:07:58 DEBUG] No candidates found for the request path '/swagger/index.html'
+[17:07:58 DEBUG] Request did not match any endpoints
+[17:07:58 DEBUG] Response markup is scheduled to include Browser Link script injection.
+[17:07:58 DEBUG] Response markup is scheduled to include browser refresh script injection.
+[17:07:58 DEBUG] Response markup was updated to include Browser Link script injection.
+[17:07:58 DEBUG] Response markup was updated to include browser refresh script injection.
+[17:07:58 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/swagger/index.html - 200 null text/html;charset=utf-8 154.8585ms
+[17:07:58 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/_framework/aspnetcore-browser-refresh.js - null null
+[17:07:58 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/_vs/browserLink - null null
+[17:07:58 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/_framework/aspnetcore-browser-refresh.js - 200 13768 application/javascript; charset=utf-8 6.6828ms
+[17:07:58 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/_vs/browserLink - 200 null text/javascript; charset=UTF-8 33.9184ms
+[17:07:58 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/swagger/v1/swagger.json - null null
+[17:07:58 DEBUG] No candidates found for the request path '/swagger/v1/swagger.json'
+[17:07:58 DEBUG] Request did not match any endpoints
+[17:07:58 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 89.9838ms
+[17:08:01 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/api/Games - null null
+[17:08:01 DEBUG] 1 candidate(s) found for the request path '/api/Games'
+[17:08:01 DEBUG] Endpoint 'CompanyEmployees.Controllers.GamesController.Get (CompanyEmployees)' with route pattern 'api/Games' is valid for the request path '/api/Games'
+[17:08:01 DEBUG] Request matched endpoint 'CompanyEmployees.Controllers.GamesController.Get (CompanyEmployees)'
+[17:08:01 DEBUG] Static files was skipped as the request already matched an endpoint.
+[17:08:01 INFORMATION] Executing endpoint 'CompanyEmployees.Controllers.GamesController.Get (CompanyEmployees)'
+[17:08:01 INFORMATION] Route matched with {action = "Get", controller = "Games"}. Executing controller action with signature CompanyEmployees.Models.Player Get() on controller CompanyEmployees.Controllers.GamesController (CompanyEmployees).
+[17:08:01 DEBUG] Execution plan of authorization filters (in the following order): ["None"]
+[17:08:01 DEBUG] Execution plan of resource filters (in the following order): ["None"]
+[17:08:01 DEBUG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+[17:08:01 DEBUG] Execution plan of exception filters (in the following order): ["None"]
+[17:08:01 DEBUG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+[17:08:01 DEBUG] Executing controller factory for controller CompanyEmployees.Controllers.GamesController (CompanyEmployees)
+[17:08:01 DEBUG] Executed controller factory for controller CompanyEmployees.Controllers.GamesController (CompanyEmployees)
+[17:08:01 DEBUG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+[17:08:01 DEBUG] Attempting to select an output formatter based on Accept header '["text/plain"]'.
+[17:08:01 DEBUG] Could not find an output formatter based on content negotiation. Accepted types were (["text/plain"])
+[17:08:01 DEBUG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+[17:08:01 DEBUG] Attempting to select the first formatter in the output formatters list which can write the result.
+[17:08:01 DEBUG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+[17:08:01 INFORMATION] Executing ObjectResult, writing value of type 'CompanyEmployees.Models.Player'.
+[17:08:01 INFORMATION] Executed action CompanyEmployees.Controllers.GamesController.Get (CompanyEmployees) in 23.9611ms
+[17:08:01 INFORMATION] Executed endpoint 'CompanyEmployees.Controllers.GamesController.Get (CompanyEmployees)'
+[17:08:01 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/api/Games - 200 null application/json; charset=utf-8 72.4247ms
+[17:08:14 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/WeatherForecast - null null
+[17:08:14 DEBUG] 1 candidate(s) found for the request path '/WeatherForecast'
+[17:08:14 DEBUG] Endpoint 'CompanyEmployees.Controllers.WeatherForecastController.Get (CompanyEmployees)' with route pattern 'WeatherForecast' is valid for the request path '/WeatherForecast'
+[17:08:14 DEBUG] Request matched endpoint 'CompanyEmployees.Controllers.WeatherForecastController.Get (CompanyEmployees)'
+[17:08:14 DEBUG] Static files was skipped as the request already matched an endpoint.
+[17:08:14 INFORMATION] Executing endpoint 'CompanyEmployees.Controllers.WeatherForecastController.Get (CompanyEmployees)'
+[17:08:14 INFORMATION] Route matched with {action = "Get", controller = "WeatherForecast"}. Executing controller action with signature System.Collections.Generic.IEnumerable`1[CompanyEmployees.WeatherForecast] Get() on controller CompanyEmployees.Controllers.WeatherForecastController (CompanyEmployees).
+[17:08:14 DEBUG] Execution plan of authorization filters (in the following order): ["None"]
+[17:08:14 DEBUG] Execution plan of resource filters (in the following order): ["None"]
+[17:08:14 DEBUG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+[17:08:14 DEBUG] Execution plan of exception filters (in the following order): ["None"]
+[17:08:14 DEBUG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+[17:08:14 DEBUG] Executing controller factory for controller CompanyEmployees.Controllers.WeatherForecastController (CompanyEmployees)
+[17:08:14 DEBUG] Executed controller factory for controller CompanyEmployees.Controllers.WeatherForecastController (CompanyEmployees)
+[17:08:14 DEBUG] Debug
+[17:08:14 INFORMATION] Information
+[17:08:14 WARNING] Warning
+[17:08:14 ERROR] Error
+[17:08:14 DEBUG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+[17:08:14 DEBUG] Attempting to select an output formatter based on Accept header '["text/plain"]'.
+[17:08:14 DEBUG] Could not find an output formatter based on content negotiation. Accepted types were (["text/plain"])
+[17:08:14 DEBUG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+[17:08:14 DEBUG] Attempting to select the first formatter in the output formatters list which can write the result.
+[17:08:14 DEBUG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+[17:08:14 INFORMATION] Executing ObjectResult, writing value of type 'CompanyEmployees.WeatherForecast[]'.
+[17:08:14 INFORMATION] Executed action CompanyEmployees.Controllers.WeatherForecastController.Get (CompanyEmployees) in 24.3851ms
+[17:08:14 INFORMATION] Executed endpoint 'CompanyEmployees.Controllers.WeatherForecastController.Get (CompanyEmployees)'
+[17:08:14 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/WeatherForecast - 200 null application/json; charset=utf-8 49.7215ms
+[17:17:16 DEBUG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+[17:17:16 DEBUG] Hosting starting
+[17:17:16 INFORMATION] Now listening on: https://localhost:7071
+[17:17:16 INFORMATION] Now listening on: http://localhost:5294
+[17:17:16 DEBUG] Loaded hosting startup assembly CompanyEmployees
+[17:17:16 DEBUG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+[17:17:16 DEBUG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+[17:17:16 DEBUG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+[17:17:16 INFORMATION] Application started. Press Ctrl+C to shut down.
+[17:17:16 INFORMATION] Hosting environment: Development
+[17:17:16 INFORMATION] Content root path: C:\Users\Aprendiz\source\repos\BlankNetDeRoger\CompanyEmployees
+[17:17:16 DEBUG] Hosting started
+[17:17:17 DEBUG] Connection id "0HNEP4JAG909R" received FIN.
+[17:17:17 DEBUG] Connection id "0HNEP4JAG909R" accepted.
+[17:17:17 DEBUG] Connection id "0HNEP4JAG909R" started.
+[17:17:17 DEBUG] Failed to authenticate HTTPS connection.
+[17:17:17 DEBUG] Connection id "0HNEP4JAG909R" stopped.
+[17:17:17 DEBUG] Connection id "0HNEP4JAG909R" sending FIN because: "The Socket transport's send loop completed gracefully."
+[17:17:17 DEBUG] Connection id "0HNEP4JAG909S" accepted.
+[17:17:17 DEBUG] Connection id "0HNEP4JAG909S" started.
+[17:17:17 DEBUG] Connection 0HNEP4JAG909S established using the following protocol: "Tls12"
+[17:17:17 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/swagger/index.html - null null
+[17:17:17 DEBUG] Wildcard detected, all requests with hosts will be allowed.
+[17:17:17 DEBUG] No candidates found for the request path '/swagger/index.html'
+[17:17:17 DEBUG] Request did not match any endpoints
+[17:17:17 DEBUG] Response markup is scheduled to include Browser Link script injection.
+[17:17:17 DEBUG] Response markup is scheduled to include browser refresh script injection.
+[17:17:17 DEBUG] Response markup was updated to include Browser Link script injection.
+[17:17:17 DEBUG] Response markup was updated to include browser refresh script injection.
+[17:17:17 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/swagger/index.html - 200 null text/html;charset=utf-8 157.2189ms
+[17:17:17 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/_vs/browserLink - null null
+[17:17:17 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/_framework/aspnetcore-browser-refresh.js - null null
+[17:17:17 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/_framework/aspnetcore-browser-refresh.js - 200 13768 application/javascript; charset=utf-8 22.3473ms
+[17:17:17 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/_vs/browserLink - 200 null text/javascript; charset=UTF-8 43.2096ms
+[17:17:17 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/swagger/v1/swagger.json - null null
+[17:17:17 DEBUG] No candidates found for the request path '/swagger/v1/swagger.json'
+[17:17:17 DEBUG] Request did not match any endpoints
+[17:17:17 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 93.4146ms
+[17:22:02 DEBUG] Config reload token fired. Checking for changes...
+[17:22:03 DEBUG] Config reload token fired. Checking for changes...
+[17:22:11 DEBUG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+[17:22:11 DEBUG] Hosting starting
+[17:22:11 INFORMATION] Now listening on: https://localhost:7071
+[17:22:11 DEBUG] Connection id "0HNEP4M293V2T" accepted.
+[17:22:11 DEBUG] Connection id "0HNEP4M293V2U" accepted.
+[17:22:11 INFORMATION] Now listening on: http://localhost:5294
+[17:22:11 DEBUG] Connection id "0HNEP4M293V2T" started.
+[17:22:11 DEBUG] Connection id "0HNEP4M293V2U" started.
+[17:22:11 DEBUG] Loaded hosting startup assembly CompanyEmployees
+[17:22:11 DEBUG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+[17:22:11 DEBUG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+[17:22:11 DEBUG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+[17:22:11 DEBUG] Connection id "0HNEP4M293V2T" received FIN.
+[17:22:11 DEBUG] Connection id "0HNEP4M293V2U" received FIN.
+[17:22:11 DEBUG] Failed to authenticate HTTPS connection.
+[17:22:11 DEBUG] Failed to authenticate HTTPS connection.
+[17:22:11 DEBUG] Connection id "0HNEP4M293V2T" stopped.
+[17:22:11 DEBUG] Connection id "0HNEP4M293V2U" stopped.
+[17:22:11 DEBUG] Connection id "0HNEP4M293V2T" sending FIN because: "The Socket transport's send loop completed gracefully."
+[17:22:11 DEBUG] Connection id "0HNEP4M293V2U" sending FIN because: "The Socket transport's send loop completed gracefully."
+[17:22:12 INFORMATION] Application started. Press Ctrl+C to shut down.
+[17:22:12 INFORMATION] Hosting environment: Development
+[17:22:12 INFORMATION] Content root path: C:\Users\Aprendiz\source\repos\BlankNetDeRoger\CompanyEmployees
+[17:22:12 DEBUG] Hosting started
+[17:22:12 DEBUG] Connection id "0HNEP4M293V2V" accepted.
+[17:22:12 DEBUG] Connection id "0HNEP4M293V2V" started.
+[17:22:12 DEBUG] Connection 0HNEP4M293V2V established using the following protocol: "Tls12"
+[17:22:12 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/swagger/index.html - null null
+[17:22:12 DEBUG] Wildcard detected, all requests with hosts will be allowed.
+[17:22:12 DEBUG] No candidates found for the request path '/swagger/index.html'
+[17:22:12 DEBUG] Request did not match any endpoints
+[17:22:12 DEBUG] Response markup is scheduled to include Browser Link script injection.
+[17:22:12 DEBUG] Response markup is scheduled to include browser refresh script injection.
+[17:22:12 DEBUG] Response markup was updated to include Browser Link script injection.
+[17:22:12 DEBUG] Response markup was updated to include browser refresh script injection.
+[17:22:12 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/swagger/index.html - 200 null text/html;charset=utf-8 113.4366ms
+[17:22:12 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/_framework/aspnetcore-browser-refresh.js - null null
+[17:22:12 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/_vs/browserLink - null null
+[17:22:12 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/_framework/aspnetcore-browser-refresh.js - 200 13768 application/javascript; charset=utf-8 9.6564ms
+[17:22:12 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/_vs/browserLink - 200 null text/javascript; charset=UTF-8 37.7308ms
+[17:22:12 INFORMATION] Request starting HTTP/2 GET https://localhost:7071/swagger/v1/swagger.json - null null
+[17:22:12 DEBUG] No candidates found for the request path '/swagger/v1/swagger.json'
+[17:22:12 DEBUG] Request did not match any endpoints
+[17:22:12 INFORMATION] Request finished HTTP/2 GET https://localhost:7071/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 85.6646ms
+[17:44:37 DEBUG] Connection id "0HNEP4M293V2V" received FIN.
+[17:44:37 DEBUG] The connection queue processing loop for 0HNEP4M293V2V completed.
+[17:44:37 DEBUG] Connection id "0HNEP4M293V2V" is closed. The last processed stream ID was 7.
+[17:44:37 DEBUG] Connection id "0HNEP4M293V2V" sending FIN because: "The Socket transport's send loop completed gracefully."
+[17:44:37 DEBUG] Connection id "0HNEP4M293V2V" stopped.
